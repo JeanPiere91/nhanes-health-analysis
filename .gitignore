@@ -1,0 +1,15 @@
+# Jupyter checkpoints
+notebooks/.ipynb_checkpoints/
+notebooks/anaconda_projects/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Windows system files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
